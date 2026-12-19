@@ -1,0 +1,18 @@
+{
+  "n_zone_sub": 21,
+  "n_zone_tx": 84,
+  "n_feeders": 840,
+  "n_nodes": 8400,
+  "zone_capacity_mva": 5040.0,
+  "peak_load_mw": 1774.2025515823802,
+  "avg_load_mw": 1116.7275683846083,
+  "n_timesteps": 96,
+  "n_converged": 96,
+  "n_not_converged": 0,
+  "vm_min": 0.9296054743539138,
+  "vm_max": 1.009947134696468,
+  "line_max_loading_%": 79.16159514606863,
+  "trafo_max_loading_%": 78.8639693406503,
+  "total_loss_peak_mw": 34.500477901254925,
+  "loss_rate_avg_%": 1.2916560038758773
+}
